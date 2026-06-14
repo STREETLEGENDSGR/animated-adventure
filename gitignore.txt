@@ -1,0 +1,44 @@
+>
+street_legends_gr/ │ ├── index.html ├── css/ │ └── style.css ├── js/ │ └── script.js ├── images/ │ ├── hero-car.png │ ├── logo.png │ ├── gallery1.jpg │ └── ... └── README.md
+
+index.html
+
+<title>Street Legends GR</title>
+STREET_LEGENDS_GR
+PREMIUM CAR COMMUNITY
+
+ΣΥΝΔΕΣΗ ΕΓΓΡΑΦΗ
+ΑΡΧΙΚΗ
+DRIFT
+ΦΩΤΟ
+ΒΙΝΤΕΟ
+MEMBERS
+EVENTS
+STICKERS
+MERCH
+LIVE IT.
+DRIFT IT.
+BE A LEGEND.
+JOIN THE LEGENDS
+ΕΠΟΜΕΝΗ ΣΥΝΑΝΤΗΣΗ
+Ημερομηνία: 17/07/2026
+
+Ώρα: 18:00
+
+Τοποθεσία: Χαλκίδα
+
+ΔΗΛΩΣΗ ΣΥΜΜΕΤΟΧΗΣ
+STREET_LEGENDS_GR STICKERS
+FRONT BANNER
+12€
+
+REAR STICKER
+10€
+
+SIDE MINI
+5€
+
+GOLD EDITION
+12€
+
+© 2026 STREET_LEGENDS_GR <script src="js/script.js"></script>
